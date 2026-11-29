@@ -536,7 +536,7 @@ body,
 }
 
 /* --------------------------------------------------------------------------
-   8. 浅色模式白昼背景美学：工程点阵 + 柔和日光弥散流动光斑（方案 A）
+   8. 浅色模式白昼背景美学：双尺度工程方格 + 柔和日光弥散流动光斑
    仅在浅色模式启用，完全不影响深色模式 #universe 星空特效
    -------------------------------------------------------------------------- */
 html:not([data-theme="dark"]) body:not([data-type="music"]) #web_bg {
@@ -546,13 +546,16 @@ html:not([data-theme="dark"]) body:not([data-type="music"]) #web_bg {
   height: 100vh !important;
   transform: none !important;
   overflow: hidden;
-  background-color: #f4f7fc !important;
+  background-color: #f6f8fc !important;
   background-image:
-    radial-gradient(circle, rgba(66, 90, 239, 0.14) 1px, transparent 1px),
-    linear-gradient(180deg, rgba(255, 255, 255, 0.55) 0%, rgba(244, 247, 252, 0.2) 50%, rgba(238, 243, 253, 0.55) 100%) !important;
-  background-size: 24px 24px, 100% 100% !important;
-  background-position: 0 0, center !important;
-  background-repeat: repeat, no-repeat !important;
+    linear-gradient(to right, rgba(66, 90, 239, 0.042) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(66, 90, 239, 0.042) 1px, transparent 1px),
+    linear-gradient(to right, rgba(66, 90, 239, 0.072) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(66, 90, 239, 0.072) 1px, transparent 1px),
+    linear-gradient(180deg, rgba(255, 255, 255, 0.45) 0%, rgba(246, 248, 252, 0.14) 48%, rgba(238, 244, 253, 0.5) 100%) !important;
+  background-size: 28px 28px, 28px 28px, 140px 140px, 140px 140px, 100% 100% !important;
+  background-position: 0 0, 0 0, 0 0, 0 0, center !important;
+  background-repeat: repeat, repeat, repeat, repeat, no-repeat !important;
 }
 
 html:not([data-theme="dark"]) #web_bg::before,
@@ -609,10 +612,10 @@ html:not([data-theme="dark"]) #web_bg::after {
 
 /* 浅色模式下卡片轻微通透，与背后白昼光晕自然融合，同时保持正文高对比度 */
 html:not([data-theme="dark"]) #post,
-html:not([data-theme="dark"]) #page:not(:has(.changelog-page)):not(:has(.charts-page)):not(:has(.hb-desk)),
+html:not([data-theme="dark"]) #page:not(:has(.changelog-page)):not(:has(.charts-page)):not(:has(.hb-desk)):not(:has(#anMusic-page)),
 html:not([data-theme="dark"]) #page:has(.changelog-page),
 html:not([data-theme="dark"]) #page:has(.charts-page),
-html:not([data-theme="dark"]) #aside-content .card-widget:not(.card-info),
+html:not([data-theme="dark"]) #aside-content .card-widget:not(.card-info):not(#card-wechat):not(#card-boarding-pass),
 html:not([data-theme="dark"]) #recent-posts > .recent-post-item {
   background: rgba(255, 255, 255, 0.9) !important;
   backdrop-filter: blur(8px);
