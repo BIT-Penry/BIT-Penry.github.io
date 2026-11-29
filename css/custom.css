@@ -161,6 +161,12 @@
   transform: skewX(-7deg);
 }
 
+[data-theme="dark"] #article-container.post-content h1::before,
+[data-theme="dark"] #post #article-container.post-content h2::before,
+[data-theme="dark"] #article-container.post-content h3::before {
+  background: var(--anzhiyu-lighttext, #f2b94b);
+}
+
 /* H4-H6：简洁克制，使用 MiSans 粗体保持小层级清晰 */
 #article-container.post-content h4 {
   font-size: 1.06em;
@@ -212,12 +218,12 @@
 }
 
 [data-theme="dark"] #article-container :not(pre) > code {
-  background: #272932;
-  background: color-mix(in srgb, var(--anzhiyu-main) 14%, #252730);
-  color: #f4cb76;
-  color: color-mix(in srgb, var(--anzhiyu-main) 78%, #ffffff);
-  border-color: rgba(242, 185, 75, 0.24);
-  border-color: color-mix(in srgb, var(--anzhiyu-main) 26%, transparent);
+  background: #2b2d37;
+  background: color-mix(in srgb, var(--anzhiyu-lighttext, #f2b94b) 10%, #262934);
+  color: #f6cd7d;
+  color: color-mix(in srgb, var(--anzhiyu-lighttext, #f2b94b) 72%, #ffffff);
+  border-color: rgba(242, 185, 75, 0.28);
+  border-color: color-mix(in srgb, var(--anzhiyu-lighttext, #f2b94b) 28%, transparent);
 }
 
 /* --------------------------------------------------------------------------
@@ -344,7 +350,7 @@
 [data-theme="dark"] #article-container figure.highlight .highlight-tools .copy-button:hover,
 [data-theme="dark"] #article-container figure.highlight .highlight-tools .expand:hover {
   background: rgba(255, 255, 255, 0.08);
-  color: var(--anzhiyu-main);
+  color: var(--anzhiyu-lighttext, #f2b94b);
 }
 
 /* 代码主体字体：Maple Mono NF CN + 连字 + 舒适行距 */
@@ -433,7 +439,7 @@
 }
 
 [data-theme="dark"] #article-container figure.highlight .code-expand-btn:hover i {
-  color: var(--anzhiyu-main) !important;
+  color: var(--anzhiyu-lighttext, #f2b94b) !important;
 }
 
 /* --------------------------------------------------------------------------
