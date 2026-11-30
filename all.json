@@ -3,9 +3,9 @@
     "friends_num": 9,
     "active_num": 8,
     "article_num": 89,
-    "last_updated_time": "2026-11-30T06:18:47.833Z",
-    "last_attempt_time": "2026-11-30T06:18:47.833Z",
-    "failed_num": 1
+    "last_updated_time": "2026-11-30T06:22:23.471Z",
+    "last_attempt_time": "2026-11-30T06:22:23.471Z",
+    "failed_num": 2
   },
   "article_data": [
     {
@@ -13,7 +13,7 @@
       "link": "https://blog.zhheo.com/p/0ycqbkty.html",
       "author": "张洪Heo",
       "avatar": "https://p.zhheo.com/8DSTSS20990281646044689944.PNG!cover_mini",
-      "summary": "这篇文章介绍了**HeoPWA**的诞生背景与使用方法：作者在iOS上习惯把网址添加到主屏幕，在电脑上用浏览器自带功能把站点装成应用，但手里的安卓平板自带浏览器不支持，换成Chrome后状态栏沉浸效果不理想、每个应用都像独立程序一样占资源，安装一个网址还要等很久。于是他花时间自己写了一个安卓端的**网页转应用**工具，体验类似**微信小程序**，一个程序里装…",
+      "summary": "这篇文章介绍了HeoPWA的诞生背景与使用方法：作者在iOS上习惯把网址添加到主屏幕，在电脑上用浏览器自带功能把站点装成应用，但手里的安卓平板自带浏览器不支持，换成Chrome后状态栏沉浸效果不理想、每个应用都像独立程序一样占资源，安装一个网址还要等很久。于是他花时间自己写了一个安卓端的网页转应用工具，体验类似微信小程序，一个程序里装多个任务。输入地址就能添…",
       "created": "2026-11-16T07:57:18.000Z",
       "updated": "2026-11-16T07:57:18.000Z",
       "site": "https://blog.zhheo.com/"
@@ -23,7 +23,7 @@
       "link": "https://blog.zhheo.com/p/st6h457x.html",
       "author": "张洪Heo",
       "avatar": "https://p.zhheo.com/8DSTSS20990281646044689944.PNG!cover_mini",
-      "summary": "这篇文章介绍了**HeoRank**的来由。作者常被问「做视频剪辑该选 M6 还是 M4 Pro」「两者差多少性能」，每次只能凭印象给个模糊倍数，过几天数字还会变，缺少稳定、可量化的参照。网上现成的对比工具要么不好用，要么口径不清，于是他按不同使用场景给芯片打**场景分**，例如视频剪辑里 M5 Pro 是 388 分、M6 是 273 分。把分数和**价格…",
+      "summary": "这篇文章介绍了HeoRank的来由。作者常被问「做视频剪辑该选 M6 还是 M4 Pro」「两者差多少性能」，每次只能凭印象给个模糊倍数，过几天数字还会变，缺少稳定、可量化的参照。网上现成的对比工具要么不好用，要么口径不清，于是他按不同使用场景给芯片打场景分，例如视频剪辑里 M5 Pro 是 388 分、M6 是 273 分。把分数和价格放在一起看，选机就不…",
       "created": "2026-11-13T03:55:38.000Z",
       "updated": "2026-11-13T03:55:38.000Z",
       "site": "https://blog.zhheo.com/"
@@ -33,7 +33,7 @@
       "link": "https://hatrix.site/posts/%E5%BE%AE%E6%9E%B6%E6%9E%84%E8%AE%BE%E8%AE%A1%E6%96%B9%E6%B3%95%E5%AD%A6/",
       "author": "Hatrix",
       "avatar": "/img/friend/friend3.png",
-      "summary": "技术研发、学习记录与作品展示",
+      "summary": "",
       "created": "2026-11-13T00:00:00.000Z",
       "updated": "2026-11-13T00:00:00.000Z",
       "site": "https://hatrix.site/"
@@ -43,7 +43,7 @@
       "link": "https://hatrix.site/posts/%E9%AA%8C%E8%AF%81%E6%96%B9%E6%B3%95%E5%AD%A6%E4%B8%8E%E6%A1%86%E6%9E%B6/",
       "author": "Hatrix",
       "avatar": "/img/friend/friend3.png",
-      "summary": "技术研发、学习记录与作品展示",
+      "summary": "",
       "created": "2026-11-11T00:00:00.000Z",
       "updated": "2026-11-11T00:00:00.000Z",
       "site": "https://hatrix.site/"
@@ -53,7 +53,7 @@
       "link": "https://blog.zhheo.com/p/74qioc4q.html",
       "author": "张洪Heo",
       "avatar": "https://p.zhheo.com/8DSTSS20990281646044689944.PNG!cover_mini",
-      "summary": "这篇文章介绍了作者运营博客**七周年**的回顾与感悟。今年是**AI**影响最大的一年，作者近八成电脑操作都通过AI完成，并用**OpenClaw**打通了从家到公司的全链路，操控软路由、NAS与智能家居。文中分享了主力模型**deepseek**的使用成本、AI辅助博客创作的方式，以及借助**suno**还原旧作等音乐创作经历，还谈到自研桌面软件、数码消费…",
+      "summary": "这篇文章介绍了作者运营博客七周年的回顾与感悟。今年是AI影响最大的一年，作者近八成电脑操作都通过AI完成，并用OpenClaw打通了从家到公司的全链路，操控软路由、NAS与智能家居。文中分享了主力模型deepseek的使用成本、AI辅助博客创作的方式，以及借助suno还原旧作等音乐创作经历，还谈到自研桌面软件、数码消费降温，以及博客未来作为深度问题靠谱信源的…",
       "created": "2026-11-09T04:16:47.000Z",
       "updated": "2026-11-09T04:16:47.000Z",
       "site": "https://blog.zhheo.com/"
@@ -73,7 +73,7 @@
       "link": "https://blog.zhheo.com/p/gl5nrovy.html",
       "author": "张洪Heo",
       "avatar": "https://p.zhheo.com/8DSTSS20990281646044689944.PNG!cover_mini",
-      "summary": "这篇文章介绍了**HeoAwards2026**年度推荐博主活动，作者以**设计师**视角逐一访问近千个友链，挑出真正值得一看的站点。今年 vibe coding 普及，冒出不少有新意的作品，博客又活了过来。文中推荐了付之一笑的 3D 场景站、马草原的摄影归档、陆陆侠的卡片式浏览、大大的小蜗牛的克制排版、QuokeCola 的理工秩序感等十多个博客，看重的是…",
+      "summary": "这篇文章介绍了HeoAwards2026年度推荐博主活动，作者以设计师视角逐一访问近千个友链，挑出真正值得一看的站点。今年 vibe coding 普及，冒出不少有新意的作品，博客又活了过来。文中推荐了付之一笑的 3D 场景站、马草原的摄影归档、陆陆侠的卡片式浏览、大大的小蜗牛的克制排版、QuokeCola 的理工秩序感等十多个博客，看重的是原创精神、交互细…",
       "created": "2026-11-06T05:42:56.000Z",
       "updated": "2026-11-06T05:42:56.000Z",
       "site": "https://blog.zhheo.com/"
@@ -83,7 +83,7 @@
       "link": "https://hatrix.site/posts/SystemVerilog%E8%AF%AD%E6%B3%95/",
       "author": "Hatrix",
       "avatar": "/img/friend/friend3.png",
-      "summary": "技术研发、学习记录与作品展示",
+      "summary": "",
       "created": "2026-11-06T00:00:00.000Z",
       "updated": "2026-11-06T00:00:00.000Z",
       "site": "https://hatrix.site/"
@@ -93,7 +93,7 @@
       "link": "https://hatrix.site/posts/%E4%BD%93%E7%B3%BB%E7%BB%93%E6%9E%84%E6%96%B9%E6%B3%95%E5%AD%A6/",
       "author": "Hatrix",
       "avatar": "/img/friend/friend3.png",
-      "summary": "技术研发、学习记录与作品展示",
+      "summary": "",
       "created": "2026-11-06T00:00:00.000Z",
       "updated": "2026-11-06T00:00:00.000Z",
       "site": "https://hatrix.site/"
@@ -103,7 +103,7 @@
       "link": "https://hatrix.site/posts/%E6%95%B0%E5%AD%97%E7%94%B5%E8%B7%AF%E5%9F%BA%E7%A1%80/",
       "author": "Hatrix",
       "avatar": "/img/friend/friend3.png",
-      "summary": "技术研发、学习记录与作品展示",
+      "summary": "",
       "created": "2026-11-06T00:00:00.000Z",
       "updated": "2026-11-06T00:00:00.000Z",
       "site": "https://hatrix.site/"
@@ -113,7 +113,7 @@
       "link": "https://blog.zhheo.com/p/0ly3ty1o.html",
       "author": "张洪Heo",
       "avatar": "https://p.zhheo.com/8DSTSS20990281646044689944.PNG!cover_mini",
-      "summary": "这篇文章介绍了洪绘敲木鱼适配 iPhoneDuo 的全过程，把内屏、外屏与折叠状态拆成**七种屏幕形态**，说明为什么不能靠设备方向或尺寸去猜姿态。文中给出苹果官方 **onHingeChange**、**UIHingeInteraction** 的用法，用 **reservedRegions** 读折痕位置和摄像头遮挡区，并提醒 **UIScreen.ma…",
+      "summary": "这篇文章介绍了洪绘敲木鱼适配 iPhoneDuo 的全过程，把内屏、外屏与折叠状态拆成七种屏幕形态，说明为什么不能靠设备方向或尺寸去猜姿态。文中给出苹果官方 onHingeChange、UIHingeInteraction 的用法，用 reservedRegions 读折痕位置和摄像头遮挡区，并提醒 UIScreen.main 在双屏设备上含义不明。最后附上…",
       "created": "2026-11-03T04:29:23.000Z",
       "updated": "2026-11-03T04:29:23.000Z",
       "site": "https://blog.zhheo.com/"
@@ -123,7 +123,7 @@
       "link": "https://blog.zhheo.com/p/8n4lwvf4.html",
       "author": "张洪Heo",
       "avatar": "https://p.zhheo.com/8DSTSS20990281646044689944.PNG!cover_mini",
-      "summary": "这篇文章介绍了 **iOS 27** 的设计尺寸变化，补齐 **iPhone 18 Pro 系列** 和首款折叠屏 **iPhone Duo** 的画布、屏幕像素与适配要点。文中给出 iPhone 18 Pro、18 Pro Max 以及 Duo 内外屏的 pt 尺寸，也保留了过去所有 iPhone、iPad 的参数表。作者还结合 **iOS 27 UI K…",
+      "summary": "这篇文章介绍了 iOS 27 的设计尺寸变化，补齐 iPhone 18 Pro 系列 和首款折叠屏 iPhone Duo 的画布、屏幕像素与适配要点。文中给出 iPhone 18 Pro、18 Pro Max 以及 Duo 内外屏的 pt 尺寸，也保留了过去所有 iPhone、iPad 的参数表。作者还结合 iOS 27 UI Kit 的更新，聊了 Liqu…",
       "created": "2026-11-03T04:29:23.000Z",
       "updated": "2026-11-03T04:29:23.000Z",
       "site": "https://blog.zhheo.com/"
@@ -133,7 +133,7 @@
       "link": "https://hatrix.site/posts/Roofline%E6%A8%A1%E5%9E%8B/",
       "author": "Hatrix",
       "avatar": "/img/friend/friend3.png",
-      "summary": "技术研发、学习记录与作品展示",
+      "summary": "",
       "created": "2026-11-03T00:00:00.000Z",
       "updated": "2026-11-03T00:00:00.000Z",
       "site": "https://hatrix.site/"
@@ -143,7 +143,7 @@
       "link": "https://blog.zhheo.com/p/gev3cm0t.html",
       "author": "张洪Heo",
       "avatar": "https://p.zhheo.com/8DSTSS20990281646044689944.PNG!cover_mini",
-      "summary": "这篇文章介绍了 **JPEG XL** 的来路、特性和目前的浏览器支持情况，并把它和 **AVIF**、**WebP**、 **HEIF** 放在一起比较。文章说明了 JXL 作为 ISO/IEC 18181 国际标准的定位，以及 **无损 JPEG 转码**、渐进解码等实用特性；也梳理了 Chrome 曾移除 JXL、又在 **Chrome 155** 重…",
+      "summary": "这篇文章介绍了 JPEG XL 的来路、特性和目前的浏览器支持情况，并把它和 AVIF、WebP、 HEIF 放在一起比较。文章说明了 JXL 作为 ISO/IEC 18181 国际标准的定位，以及 无损 JPEG 转码、渐进解码等实用特性；也梳理了 Chrome 曾移除 JXL、又在 Chrome 155 重新支持这段反复。最后按网页、照片归档、手机拍摄、…",
       "created": "2026-10-29T07:25:04.000Z",
       "updated": "2026-10-29T07:25:04.000Z",
       "site": "https://blog.zhheo.com/"
@@ -153,7 +153,7 @@
       "link": "https://blog.zhheo.com/p/wwo2eeec.html",
       "author": "张洪Heo",
       "avatar": "https://p.zhheo.com/8DSTSS20990281646044689944.PNG!cover_mini",
-      "summary": "这篇文章介绍了 **iOS 27.2** 新增的**限制运动数据**功能，用来屏蔽应用通过**摇一摇**触发的开屏广告。开启路径是进入**隐私与安全**，选择运动与健身，再点限制运动数据，最后在右上角编辑中把所有应用加入列表。文章同时澄清了两个常见误解：限制动作数据**不影响视频软件的横竖屏自动切换**，也**不影响导航软件的陀螺仪**。作者建议先把所有软件…",
+      "summary": "这篇文章介绍了 iOS 27.2 新增的限制运动数据功能，用来屏蔽应用通过摇一摇触发的开屏广告。开启路径是进入隐私与安全，选择运动与健身，再点限制运动数据，最后在右上角编辑中把所有应用加入列表。文章同时澄清了两个常见误解：限制动作数据不影响视频软件的横竖屏自动切换，也不影响导航软件的陀螺仪。作者建议先把所有软件都加入列表，遇到不可用的情况再单独解禁，并预测摇…",
       "created": "2026-10-27T02:50:43.000Z",
       "updated": "2026-10-27T02:50:43.000Z",
       "site": "https://blog.zhheo.com/"
@@ -163,7 +163,7 @@
       "link": "https://blog.zhheo.com/p/g10nqrgd.html",
       "author": "张洪Heo",
       "avatar": "https://p.zhheo.com/8DSTSS20990281646044689944.PNG!cover_mini",
-      "summary": "这篇文章介绍了 **EncoDeck**，一个用 WinUI 3 写的 Windows 耳机控制工具，把欢律里常用的耳机设置搬到电脑上：电量、降噪切换、EQ、空间音频、触控手势和双设备连接都能在托盘面板里完成，还能绑全局快捷键。文章说明了它的**托盘快捷面板**、**连接弹窗不抢音频**等细节，也提醒真机验证目前集中在 **OPPO Enco X4**，其他…",
+      "summary": "这篇文章介绍了 EncoDeck，一个用 WinUI 3 写的 Windows 耳机控制工具，把欢律里常用的耳机设置搬到电脑上：电量、降噪切换、EQ、空间音频、触控手势和双设备连接都能在托盘面板里完成，还能绑全局快捷键。文章说明了它的托盘快捷面板、连接弹窗不抢音频等细节，也提醒真机验证目前集中在 OPPO Enco X4，其他品牌多为协议移植实现，写入功能尚…",
       "created": "2026-10-26T05:10:37.000Z",
       "updated": "2026-10-26T05:10:37.000Z",
       "site": "https://blog.zhheo.com/"
@@ -173,7 +173,7 @@
       "link": "https://blog.zhheo.com/p/rdxftsp4.html",
       "author": "张洪Heo",
       "avatar": "https://p.zhheo.com/8DSTSS20990281646044689944.PNG!cover_mini",
-      "summary": "这篇文章介绍了把 AI 编程的活动上下文从 1M 压到 30 万 token 后，花费明显下降、体验却没变差的经历。文章从 **lost in the middle** 现象说起，解释上下文窗口并非越大越好；再结合 OpenAI Codex 产品负责人 Alexander Embiricos 的采访，拆解 **compaction** 机制如何横跨模型、AP…",
+      "summary": "这篇文章介绍了把 AI 编程的活动上下文从 1M 压到 30 万 token 后，花费明显下降、体验却没变差的经历。文章从 lost in the middle 现象说起，解释上下文窗口并非越大越好；再结合 OpenAI Codex 产品负责人 Alexander Embiricos 的采访，拆解 compaction 机制如何横跨模型、API 和 harn…",
       "created": "2026-10-23T08:36:13.000Z",
       "updated": "2026-10-23T08:36:13.000Z",
       "site": "https://blog.zhheo.com/"
@@ -183,7 +183,7 @@
       "link": "https://blog.zhheo.com/p/ij44odfx.html",
       "author": "张洪Heo",
       "avatar": "https://p.zhheo.com/8DSTSS20990281646044689944.PNG!cover_mini",
-      "summary": "这篇文章介绍了作者用华为云**200 元无门槛券**实测 DeepSeek-V4.1-Flash 的花费情况。华为云限制每分钟最多 100 万 token，速度快的模型极易触顶，即使单线程任务也会被**限速中断**，最终出现 **22% 的失败率**，想解除限额还得提交工单。本次测试约 2.5 亿 token 就花掉 193.97 元，**缓存命中率低到离谱…",
+      "summary": "这篇文章介绍了作者用华为云200 元无门槛券实测 DeepSeek-V4.1-Flash 的花费情况。华为云限制每分钟最多 100 万 token，速度快的模型极易触顶，即使单线程任务也会被限速中断，最终出现 22% 的失败率，想解除限额还得提交工单。本次测试约 2.5 亿 token 就花掉 193.97 元，缓存命中率低到离谱，推高了单价。作者建议：没有…",
       "created": "2026-10-22T06:43:50.000Z",
       "updated": "2026-10-22T06:43:50.000Z",
       "site": "https://blog.zhheo.com/"
@@ -193,7 +193,7 @@
       "link": "https://hatrix.site/posts/WSL2%E5%92%8CDocker%E7%8E%AF%E5%A2%83/",
       "author": "Hatrix",
       "avatar": "/img/friend/friend3.png",
-      "summary": "技术研发、学习记录与作品展示",
+      "summary": "",
       "created": "2026-10-22T00:00:00.000Z",
       "updated": "2026-10-22T00:00:00.000Z",
       "site": "https://hatrix.site/"
@@ -203,7 +203,7 @@
       "link": "https://blog.zhheo.com/p/b1p1a4z2.html",
       "author": "张洪Heo",
       "avatar": "https://p.zhheo.com/8DSTSS20990281646044689944.PNG!cover_mini",
-      "summary": "这篇文章介绍了作者整理**百度网盘**时，发现关于小学初中的照片几乎空白，由此想到**QQ空间**里还存着大量没保存的老照片，于是找到**企鹅相册（QzonePhoto）**把它们搬回本地的过程。文章介绍了这款**开源、本地处理**的桌面工具，相册、照片、视频、动态都能批量下载，按 QQ 号、相册和年份整理目录，带任务队列和失败重试，覆盖 **Windows…",
+      "summary": "这篇文章介绍了作者整理百度网盘时，发现关于小学初中的照片几乎空白，由此想到QQ空间里还存着大量没保存的老照片，于是找到企鹅相册（QzonePhoto）把它们搬回本地的过程。文章介绍了这款开源、本地处理的桌面工具，相册、照片、视频、动态都能批量下载，按 QQ 号、相册和年份整理目录，带任务队列和失败重试，覆盖 Windows、macOS、Linux，不用注册官…",
       "created": "2026-10-20T08:15:23.000Z",
       "updated": "2026-10-20T08:15:23.000Z",
       "site": "https://blog.zhheo.com/"
@@ -213,7 +213,7 @@
       "link": "https://hatrix.site/posts/GEMM%E4%BC%98%E5%8C%96/",
       "author": "Hatrix",
       "avatar": "/img/friend/friend3.png",
-      "summary": "技术研发、学习记录与作品展示",
+      "summary": "",
       "created": "2026-10-08T00:00:00.000Z",
       "updated": "2026-10-08T00:00:00.000Z",
       "site": "https://hatrix.site/"
@@ -223,7 +223,7 @@
       "link": "https://hatrix.site/posts/%E5%BE%AE%E7%A7%AF%E5%88%86/",
       "author": "Hatrix",
       "avatar": "/img/friend/friend3.png",
-      "summary": "技术研发、学习记录与作品展示",
+      "summary": "",
       "created": "2026-10-04T00:00:00.000Z",
       "updated": "2026-10-04T00:00:00.000Z",
       "site": "https://hatrix.site/"
@@ -233,7 +233,7 @@
       "link": "https://hatrix.site/posts/%E6%A6%82%E7%8E%87%E8%AE%BA%E4%B8%8E%E6%95%B0%E7%90%86%E7%BB%9F%E8%AE%A1/",
       "author": "Hatrix",
       "avatar": "/img/friend/friend3.png",
-      "summary": "技术研发、学习记录与作品展示",
+      "summary": "",
       "created": "2026-10-02T00:00:00.000Z",
       "updated": "2026-10-02T00:00:00.000Z",
       "site": "https://hatrix.site/"
@@ -243,7 +243,7 @@
       "link": "https://hatrix.site/posts/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0/",
       "author": "Hatrix",
       "avatar": "/img/friend/friend3.png",
-      "summary": "技术研发、学习记录与作品展示",
+      "summary": "",
       "created": "2026-09-27T00:00:00.000Z",
       "updated": "2026-09-27T00:00:00.000Z",
       "site": "https://hatrix.site/"
@@ -453,7 +453,7 @@
       "link": "https://hatrix.site/posts/Xilinx%20FPGA%E5%BC%80%E5%8F%91/",
       "author": "Hatrix",
       "avatar": "/img/friend/friend3.png",
-      "summary": "技术研发、学习记录与作品展示",
+      "summary": "",
       "created": "2026-02-10T16:00:00.000Z",
       "updated": "2026-02-10T16:00:00.000Z",
       "site": "https://hatrix.site/"
