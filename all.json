@@ -3,9 +3,9 @@
     "friends_num": 9,
     "active_num": 8,
     "article_num": 89,
-    "last_updated_time": "2026-11-30T06:22:23.471Z",
-    "last_attempt_time": "2026-11-30T06:22:23.471Z",
-    "failed_num": 2
+    "last_updated_time": "2026-11-30T07:17:12.170Z",
+    "last_attempt_time": "2026-11-30T07:17:12.170Z",
+    "failed_num": 1
   },
   "article_data": [
     {
@@ -33,7 +33,7 @@
       "link": "https://hatrix.site/posts/%E5%BE%AE%E6%9E%B6%E6%9E%84%E8%AE%BE%E8%AE%A1%E6%96%B9%E6%B3%95%E5%AD%A6/",
       "author": "Hatrix",
       "avatar": "/img/friend/friend3.png",
-      "summary": "",
+      "summary": "数字电路基础中建立了运算单元、片上存储和时序约束等基本概念。微架构设计把计算任务落实到运算单元、存储和连线上。设计时要确定运算在哪些周期执行、中间值放在哪里、数据怎样在模块之间交接，以及下一次任务何时能启动。 所谓的任务，可以指一个输入样本、一次循环迭代、一块矩阵，也可以是一帧图像；同一设计在不同粒度下会有不同的延迟和启动间隔。 数据流图（Data-flow…",
       "created": "2026-11-13T00:00:00.000Z",
       "updated": "2026-11-13T00:00:00.000Z",
       "site": "https://hatrix.site/"
@@ -43,7 +43,7 @@
       "link": "https://hatrix.site/posts/%E9%AA%8C%E8%AF%81%E6%96%B9%E6%B3%95%E5%AD%A6%E4%B8%8E%E6%A1%86%E6%9E%B6/",
       "author": "Hatrix",
       "avatar": "/img/friend/friend3.png",
-      "summary": "",
+      "summary": "功能验证要回答的是，设计在规定的使用条件下，是否表现出规格要求的行为。这里同时存在两个边界：设计承诺完成什么，以及外部环境允许怎样使用它。只描述输出结果而不描述输入前提，检查器就可能把未定义行为当成错误；只描述正常环境而不考虑异常处理，又会漏掉规格明确要求的恢复能力。 规格通常同时包含功能、接口、时序和性能要求。功能规定输入与输出之间的关系；接口规定交互如何…",
       "created": "2026-11-11T00:00:00.000Z",
       "updated": "2026-11-11T00:00:00.000Z",
       "site": "https://hatrix.site/"
@@ -83,7 +83,7 @@
       "link": "https://hatrix.site/posts/SystemVerilog%E8%AF%AD%E6%B3%95/",
       "author": "Hatrix",
       "avatar": "/img/friend/friend3.png",
-      "summary": "",
+      "summary": "SystemVerilog 扩展了 Verilog 的类型、过程块和接口，并提供用于仿真验证的类。本篇默认已掌握 Verilog，重点整理 RTL 开发和自测中常用的写法。 源文件使用 .sv，工程中启用 SystemVerilog 模式。Verilog 的模块、参数、assign、拼接、位选和运算符仍然适用。 RTL 信号通常使用 logic，它支持 0/…",
       "created": "2026-11-06T00:00:00.000Z",
       "updated": "2026-11-06T00:00:00.000Z",
       "site": "https://hatrix.site/"
@@ -93,7 +93,7 @@
       "link": "https://hatrix.site/posts/%E4%BD%93%E7%B3%BB%E7%BB%93%E6%9E%84%E6%96%B9%E6%B3%95%E5%AD%A6/",
       "author": "Hatrix",
       "avatar": "/img/friend/friend3.png",
-      "summary": "",
+      "summary": "处理器、存储器和互连共同决定程序如何执行。指令集规定软件能看到的行为，微架构安排内部的数据通路与执行顺序，操作系统和编译器再把程序映射到这些硬件资源上。 编码有有权码和无权码之分，常见的有权码有 8421 码、5421 码、2421 码等，无权码有余三码、余三循环码、格雷码等。在机器中使用的连同符号一起数码化的二进制数称为机器数，机器数对应的真正数值称为真值…",
       "created": "2026-11-06T00:00:00.000Z",
       "updated": "2026-11-06T00:00:00.000Z",
       "site": "https://hatrix.site/"
@@ -103,7 +103,7 @@
       "link": "https://hatrix.site/posts/%E6%95%B0%E5%AD%97%E7%94%B5%E8%B7%AF%E5%9F%BA%E7%A1%80/",
       "author": "Hatrix",
       "avatar": "/img/friend/friend3.png",
-      "summary": "",
+      "summary": "布尔代数是专门研究二值逻辑的数学结构，真值表是其中的重要工具，用于列举逻辑表达式（逻辑函数）在所有可能输入情况下的结果。在设计逻辑电路的过程中，需要对逻辑函数进行化简，可以使用公式、卡诺图、QM 法等方法完成操作。布尔代数定义了与、或、非、与非、或非、异或、同或七种基本运算。基本运算叠加复合，可以构成许多实用的逻辑函数。有了逻辑函数的概念后，还需要用电路去实…",
       "created": "2026-11-06T00:00:00.000Z",
       "updated": "2026-11-06T00:00:00.000Z",
       "site": "https://hatrix.site/"
@@ -133,7 +133,7 @@
       "link": "https://hatrix.site/posts/Roofline%E6%A8%A1%E5%9E%8B/",
       "author": "Hatrix",
       "avatar": "/img/friend/friend3.png",
-      "summary": "",
+      "summary": "输入单个样本（对于 CNN 而言就是一张图像），模型进行一次完整的前向传播所发生的浮点运算个数，也即模型的时间复杂度。单位是 #FLOP or FLOPs。 输入单个样本，模型完成一次前向传播过程中所发生的内存交换总量，也即模型的空间复杂度。在理想情况下（即不考虑片上缓存），模型的访存量就是模型各层权重参数的内存占用（Kernel Mem）与每层所输出的特征…",
       "created": "2026-11-03T00:00:00.000Z",
       "updated": "2026-11-03T00:00:00.000Z",
       "site": "https://hatrix.site/"
@@ -193,7 +193,7 @@
       "link": "https://hatrix.site/posts/WSL2%E5%92%8CDocker%E7%8E%AF%E5%A2%83/",
       "author": "Hatrix",
       "avatar": "/img/friend/friend3.png",
-      "summary": "",
+      "summary": "NVIDIA 官方的 CUDA on WSL 支持明确针对 WSL 2；Windows NVIDIA Driver 可以把 GPU 透传到 WSL。WSL 里面不要再安装 Linux NVIDIA 显卡驱动，只需要安装相应 CUDA Toolkit。环境搭建步骤如下： 项目在 WSL 的 /home/hrx/ws。以下 Docker 命令都从 WSL 终端的…",
       "created": "2026-10-22T00:00:00.000Z",
       "updated": "2026-10-22T00:00:00.000Z",
       "site": "https://hatrix.site/"
@@ -213,7 +213,7 @@
       "link": "https://hatrix.site/posts/GEMM%E4%BC%98%E5%8C%96/",
       "author": "Hatrix",
       "avatar": "/img/friend/friend3.png",
-      "summary": "",
+      "summary": "针对 NVIDIA GPU 的通用矩阵乘法（GEMM）优化已有非常成熟的套路，此处进行梳理，介绍 GEMM 中的数据分块和如何在多级存储进行数据搬运，核心思想是怎么样让数据放在更近的存储上，从而将访存延迟掩盖在计算延迟中，减少存储墙的影响，这也是 HPC 优化的核心思想。 workload 是芯片实际服务的工作负载，包括模型结构、输入 shape、batch…",
       "created": "2026-10-08T00:00:00.000Z",
       "updated": "2026-10-08T00:00:00.000Z",
       "site": "https://hatrix.site/"
@@ -223,7 +223,7 @@
       "link": "https://hatrix.site/posts/%E5%BE%AE%E7%A7%AF%E5%88%86/",
       "author": "Hatrix",
       "avatar": "/img/friend/friend3.png",
-      "summary": "",
+      "summary": "三角函数和双曲函数：三角函数是定义在单位圆上的，参数双曲函数是定义在单位等轴双曲线上的。双曲函数和三角函数在复平面上仅仅差一个正交旋转。 三角函数图像（注意反三角函数的定义域） 相关微积分公式 极值点和极值：一元函数中一阶导数为 0 的点，以及多元函数中所有偏导数同时为 0 的点称为驻点，是极值点的候选点。函数取得局部极大值或局部极小值的点称为极值点，极值点…",
       "created": "2026-10-04T00:00:00.000Z",
       "updated": "2026-10-04T00:00:00.000Z",
       "site": "https://hatrix.site/"
@@ -233,7 +233,7 @@
       "link": "https://hatrix.site/posts/%E6%A6%82%E7%8E%87%E8%AE%BA%E4%B8%8E%E6%95%B0%E7%90%86%E7%BB%9F%E8%AE%A1/",
       "author": "Hatrix",
       "avatar": "/img/friend/friend3.png",
-      "summary": "",
+      "summary": "排列和排列数：从 nnn 个互不相同的元素中取出 mmm 个（m≤nm\\le nm≤n），按一定顺序排成一列，就得到一个排列；所有不同排列的个数称为排列数，记作 AnmA_n^mAnm​。第一个位置有 nnn 种选择，此后每个位置都比前一个少一种选择，因此 组合和组合数：从 nnn 个互不相同的元素中任取 mmm 个（m≤nm\\le nm≤n）并成一组，不考…",
       "created": "2026-10-02T00:00:00.000Z",
       "updated": "2026-10-02T00:00:00.000Z",
       "site": "https://hatrix.site/"
@@ -243,7 +243,7 @@
       "link": "https://hatrix.site/posts/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0/",
       "author": "Hatrix",
       "avatar": "/img/friend/friend3.png",
-      "summary": "",
+      "summary": "向量空间：一个配备了向量加法和标量乘法的集合。这两种运算在集合内封闭，并满足加法交换律、加法结合律、零向量与加法逆元规则，以及数乘单位律、数乘结合律和分配律。向量空间是独立于基而存在的抽象概念，基只是描述它的一种工具。向量是向量空间中的元素，因此也不一定是带方向的箭头，还可以是数列、函数或多项式。 子空间：向量空间里的一个较小集合：它包含零向量，且对加和数乘…",
       "created": "2026-09-27T00:00:00.000Z",
       "updated": "2026-09-27T00:00:00.000Z",
       "site": "https://hatrix.site/"
@@ -323,7 +323,7 @@
       "link": "https://blog.anheyu.com/posts/gJHa",
       "author": "安知鱼",
       "avatar": "https://cdn.jsdelivr.net/npm/anzhiyu-blog-static@1.0.4/img/avatar.jpg",
-      "summary": "",
+      "summary": "鱼鱼身兼多职，精力有限，请详细阅读本教程后还有疑问再向客服或群管理提问！！！ QQ 群：1036502045 加入群聊可及时了解服务状态，并获得更多支持。 如果服务出现大范围异常，群内通常会第一时间出现大量反馈。 如果你遇到报错，但群内暂无集中反馈，建议先参考下方排错教程自行检查。感谢理解与支持。 打开鱼鱼API (https://sub.anzhiyu.c…",
       "created": "2026-06-07T02:50:00.000Z",
       "updated": "2026-06-07T02:50:00.000Z",
       "site": "https://blog.anheyu.com/"
@@ -333,7 +333,7 @@
       "link": "https://blog.anheyu.com/posts/Xtbx",
       "author": "安知鱼",
       "avatar": "https://cdn.jsdelivr.net/npm/anzhiyu-blog-static@1.0.4/img/avatar.jpg",
-      "summary": "",
+      "summary": "Codex 是 OpenAI 官方的命令行 AI 编程助手，支持通过 cch 代理使用。 注意：Codex 使用 OpenAI 兼容格式，端点需要包含 /v1 路径。 注意：Codex CLI、Codex App、Visual Studio Code Codex插件都可用该指南 注意：不需要安装Codex CLI的用户请直接跳转到 codex配置一栏 win…",
       "created": "2026-06-07T02:49:30.000Z",
       "updated": "2026-06-07T02:49:30.000Z",
       "site": "https://blog.anheyu.com/"
@@ -453,7 +453,7 @@
       "link": "https://hatrix.site/posts/Xilinx%20FPGA%E5%BC%80%E5%8F%91/",
       "author": "Hatrix",
       "avatar": "/img/friend/friend3.png",
-      "summary": "",
+      "summary": "FPGA 全称 Field-Programmable Gate Array（现场可编程逻辑阵列），是 PLD（Programmable Logic Device，可编程逻辑设备）的一种，通过编写硬件描述语言的代码就可以改变电路结构。FPGA 的设计初衷是减少芯片流片的成本，第一块 FPGA 于 1985 年由 Xilinx 正式推出并商用，型号为 XC206…",
       "created": "2026-02-10T16:00:00.000Z",
       "updated": "2026-02-10T16:00:00.000Z",
       "site": "https://hatrix.site/"
@@ -603,7 +603,7 @@
       "link": "https://blog.anheyu.com/posts/n1qu",
       "author": "安知鱼",
       "avatar": "https://cdn.jsdelivr.net/npm/anzhiyu-blog-static@1.0.4/img/avatar.jpg",
-      "summary": "",
+      "summary": "想起来刚毕业时，腾讯面试官问我：“你了解 CSRF 吗？如何应对 CSRF 攻击？” 当时的我了解得实在不够深入，支支吾吾说不清楚。虽然事后专门去学习了，但发现这个知识点就像鱼一样，只有 7 秒钟的记忆，过段时间就忘了。 CSRF，全称是 Cross-Site Request Forgery，中文译为 跨站请求伪造。 听起来很专业，但说白了就是：攻击者想办法…",
       "created": "2025-10-31T06:57:58.000Z",
       "updated": "2025-10-31T06:57:58.000Z",
       "site": "https://blog.anheyu.com/"
