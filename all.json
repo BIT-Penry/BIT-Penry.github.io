@@ -3,11 +3,21 @@
     "friends_num": 9,
     "active_num": 8,
     "article_num": 89,
-    "last_updated_time": "2026-11-30T07:17:12.170Z",
-    "last_attempt_time": "2026-11-30T07:17:12.170Z",
+    "last_updated_time": "2026-11-30T21:30:53.134Z",
+    "last_attempt_time": "2026-11-30T21:30:53.134Z",
     "failed_num": 1
   },
   "article_data": [
+    {
+      "title": "近况与思考",
+      "link": "https://blog.peter267.com/posts/post48/",
+      "author": "Peter267",
+      "avatar": "https://weavatar.com/avatar/38aff398898177c9263da0e79f294cac6b035b02be2d75d4d5c215d4c2dc1927",
+      "summary": "这篇文章记录了作者初三开学三个月的近况：暑假几乎荒废、学业落下，却迷上 vibe coding，每晚用 Codex 写代码，耗时多而收效有限；月考不佳，期中语文进步到全班前列。还写到用 B 站收益在西部数码注册 peter267.com，被同学反复“逗”弄、撕掉同学卷子，以及对班里谈恋爱、开黄腔、不尊师风气的不适。",
+      "created": "2026-11-30T15:59:00.000Z",
+      "updated": "2026-11-30T15:59:00.000Z",
+      "site": "https://blog.peter267.com"
+    },
     {
       "title": "HeoPWA发布：安卓手机的网页转应用小工具",
       "link": "https://blog.zhheo.com/p/0ycqbkty.html",
@@ -646,16 +656,6 @@
       "summary": "这篇迟来的周记记录了作者充实的一周：9 月末体育月测中 50 米跑首次及格、肺活量优秀，坚持跑步效果显著；周日参加北京研学，正值抗战胜利 80 周年，参观了抗战纪念馆、卢沟桥等地；班主任因作者擅长计算机推荐其参加 NOI 竞赛；数学课上用 GeoGebra 绘制尺规作图遇到问题。开学首月压力虽大，作者仍决心坚持，并祝大家双节快乐。",
       "created": "2025-10-01T15:15:00.000Z",
       "updated": "2025-10-01T15:15:00.000Z",
-      "site": "https://blog.peter267.com"
-    },
-    {
-      "title": "关于博客类型变化的通知",
-      "link": "https://blog.peter267.com/posts/post36/",
-      "author": "Peter267",
-      "avatar": "https://weavatar.com/avatar/38aff398898177c9263da0e79f294cac6b035b02be2d75d4d5c215d4c2dc1927",
-      "summary": "这篇文章是博主关于博客定位调整的通知：由于自觉科技博客难度大、达不到教导他人的水平，决定将博客转变为生活类博客，计划每周写周记记录生活，让日子更有意义，同时借此提升写作水平；科技类文章仍会保留一些，但比重会降低。",
-      "created": "2025-09-20T15:30:00.000Z",
-      "updated": "2025-09-20T15:30:00.000Z",
       "site": "https://blog.peter267.com"
     },
     {
