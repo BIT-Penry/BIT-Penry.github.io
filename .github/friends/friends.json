@@ -1,0 +1,57 @@
+[
+  {
+    "link_list": [
+      {
+        "name": "梦爱吃鱼",
+        "link": "https://blog.bsgun.cn/",
+        "avatar": "https://oss-cdn.bsgun.cn/logo/avatar.256.png"
+      },
+      {
+        "name": "清羽飞扬",
+        "link": "https://blog.liushen.fun/",
+        "avatar": "https://blog.liushen.fun/info/avatar.ico",
+        "atom": "https://blog.liushen.fun/atom.xml"
+      },
+      {
+        "name": "安知鱼",
+        "link": "https://blog.anheyu.com/",
+        "avatar": "https://cdn.jsdelivr.net/npm/anzhiyu-blog-static@1.0.4/img/avatar.jpg"
+      },
+      {
+        "name": "张洪Heo",
+        "link": "https://blog.zhheo.com/",
+        "avatar": "https://p.zhheo.com/8DSTSS20990281646044689944.PNG!cover_mini"
+      },
+      {
+        "name": "风记星辰",
+        "link": "https://www.thyuu.com",
+        "avatar": "https://std.thyuu.com/logo.svg",
+        "atom": "https://www.thyuu.com/feed/"
+      }
+    ]
+  },
+  {
+    "link_list": [
+      {
+        "name": "Fano-O",
+        "link": "https://www.richfan.cn/",
+        "avatar": "/img/friend/friend1.jpg"
+      },
+      {
+        "name": "冰梦",
+        "link": "https://icemyst.github.io/",
+        "avatar": "/img/friend/friend2.jpg"
+      },
+      {
+        "name": "Hatrix",
+        "link": "https://hatrix.site/",
+        "avatar": "/img/friend/friend3.png"
+      },
+      {
+        "name": "Peter267",
+        "link": "https://blog.peter267.com",
+        "avatar": "https://weavatar.com/avatar/38aff398898177c9263da0e79f294cac6b035b02be2d75d4d5c215d4c2dc1927"
+      }
+    ]
+  }
+]

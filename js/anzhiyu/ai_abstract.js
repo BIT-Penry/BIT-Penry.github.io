@@ -249,11 +249,18 @@
         explanation.innerHTML = animationText;
         indexJ = (indexJ % 3) + 1;
       }, 500);
+      const isLocalPreview = ["localhost", "127.0.0.1", "0.0.0.0"].includes(location.hostname);
+      const hasCustomLocalAi =
+        typeof postAI === "string" &&
+        postAI.trim() !== "" &&
+        postAI.trim() !== "true" &&
+        postAI.trim() !== "undefined";
+      const localFallbackNotice = "本地预览域名未在 TianliGPT 白名单内，部署至 penry.asia 后将自动展示 AI 摘要。";
       const response = await fetch(`https://summary.tianli0.top/`, requestOptions);
-      let result;
+      let result = {};
       if (response.status === 403) {
         result = {
-          summary: "403 refer与key不匹配。",
+          summary: isLocalPreview ? "" : "403 refer与key不匹配。",
         };
       } else if (response.status === 500) {
         result = {
@@ -263,21 +270,31 @@
         result = await response.json();
       }
 
-      summary = result.summary.trim();
+      summary = typeof result.summary === "string" ? result.summary.trim() : "";
       summaryID = result.id;
 
       setTimeout(() => {
         aiTitleRefreshIcon.style.opacity = "1";
       }, 300);
+      clearInterval(animationInterval);
       if (summary) {
         startAI(summary);
+      } else if (isLocalPreview) {
+        if (hasCustomLocalAi) {
+          aiAbstractLocal();
+        } else {
+          startAI(localFallbackNotice);
+        }
       } else {
         startAI("摘要获取失败!!!请检查Tianli服务是否正常!!!");
       }
-      clearInterval(animationInterval);
     } catch (error) {
       console.error(error);
-      explanation.innerHTML = "发生异常" + error;
+      if (["localhost", "127.0.0.1", "0.0.0.0"].includes(location.hostname)) {
+        startAI("本地预览域名未在 TianliGPT 白名单内，部署至 penry.asia 后将自动展示 AI 摘要。");
+      } else {
+        explanation.innerHTML = "发生异常" + error;
+      }
     }
   }
 

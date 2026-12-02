@@ -7,7 +7,8 @@
     BLOG_LOCATION: {
       lng: 116.32,
       lat: 39.97,
-      label: "北京·博主"
+      city: "海淀",
+      label: "北京市"
     },
     CACHE_DURATION: 60 * 60 * 1000,
     CACHE_KEY: "penry_visitor_ip_v2"
@@ -417,38 +418,39 @@
         --bp-stub: #f7f9fe;
         --bp-ink: #0f172a;
         --bp-sub: #475569;
-        --bp-muted: #94a3b8;
-        --bp-accent: #425aef;
-        --bp-accent-soft: rgba(66, 90, 239, 0.09);
-        --bp-dash: rgba(66, 90, 239, 0.22);
+        --bp-muted: #64748b;
+        --bp-accent: var(--anzhiyu-main, #425aef);
+        --bp-accent-soft: color-mix(in srgb, var(--bp-accent) 9%, transparent);
+        --bp-dash: #d4dae4;
         position: relative;
         padding: 0;
         margin: 0;
         border: none;
         background: transparent;
-        filter: drop-shadow(0 10px 22px rgba(15, 23, 42, 0.09));
+        filter: drop-shadow(0 3px 6px rgba(15, 23, 42, 0.09));
         color: var(--bp-ink);
+        font-family: "MiSans", -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif;
         font-size: 0.8rem;
         line-height: 1.5;
       }
       [data-theme="dark"] #welcome-info {
-        --bp-card: #1b2232;
-        --bp-stub: #151b28;
+        --bp-card: #242429;
+        --bp-stub: #1e1e23;
         --bp-ink: #f8fafc;
         --bp-sub: #cbd5e1;
-        --bp-muted: #7c8aa5;
-        --bp-accent: #818cf8;
-        --bp-accent-soft: rgba(129, 140, 248, 0.16);
-        --bp-dash: rgba(129, 140, 248, 0.26);
-        filter: drop-shadow(0 14px 28px rgba(0, 0, 0, 0.48));
+        --bp-muted: #a3a3ae;
+        --bp-accent: var(--anzhiyu-main, #f2b94b);
+        --bp-accent-soft: color-mix(in srgb, var(--bp-accent) 12%, transparent);
+        --bp-dash: #414147;
+        filter: drop-shadow(0 3px 6px rgba(0, 0, 0, 0.24));
       }
       .bp-upper {
         position: relative;
-        border-radius: 16px 16px 0 0;
-        padding: 14px 16px 15px;
+        border-radius: 14px 14px 0 0;
+        padding: 18px 18px 20px;
         background:
-          radial-gradient(circle at 0 100%, transparent 8.5px, var(--bp-card) 9px) bottom left / 50.5% 100% no-repeat,
-          radial-gradient(circle at 100% 100%, transparent 8.5px, var(--bp-card) 9px) bottom right / 50.5% 100% no-repeat;
+          radial-gradient(circle at 0 100%, transparent 5.5px, var(--bp-card) 6px) bottom left / 50.5% 100% no-repeat,
+          radial-gradient(circle at 100% 100%, transparent 5.5px, var(--bp-card) 6px) bottom right / 50.5% 100% no-repeat;
       }
       .bp-upper.is-solo {
         border-radius: 16px;
@@ -460,15 +462,15 @@
         left: 12px;
         right: 12px;
         bottom: 0;
-        border-bottom: 1.5px dashed var(--bp-dash);
+        border-bottom: 1px dashed var(--bp-dash);
         pointer-events: none;
       }
       .bp-lower {
-        border-radius: 0 0 16px 16px;
-        padding: 12px 16px 13px;
+        border-radius: 0 0 14px 14px;
+        padding: 16px 18px;
         background:
-          radial-gradient(circle at 0 0, transparent 8.5px, var(--bp-stub) 9px) top left / 50.5% 100% no-repeat,
-          radial-gradient(circle at 100% 0, transparent 8.5px, var(--bp-stub) 9px) top right / 50.5% 100% no-repeat;
+          radial-gradient(circle at 0 0, transparent 5.5px, var(--bp-stub) 6px) top left / 50.5% 100% no-repeat,
+          radial-gradient(circle at 100% 0, transparent 5.5px, var(--bp-stub) 6px) top right / 50.5% 100% no-repeat;
       }
       .bp-top {
         display: flex;
@@ -477,31 +479,23 @@
         gap: 8px;
       }
       .bp-brand {
-        display: inline-flex;
-        align-items: center;
-        gap: 7px;
+        display: flex;
+        flex-direction: column;
+        gap: 3px;
         min-width: 0;
-        font-size: 0.72rem;
-        letter-spacing: 0.05em;
-        font-weight: 600;
+        font-size: 12px;
         color: var(--bp-muted);
       }
-      .pw-dot {
-        width: 7px;
-        height: 7px;
-        border-radius: 50%;
-        background: #10b981;
-        box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.18);
-        flex-shrink: 0;
-        animation: pwPulse 2.4s ease-in-out infinite;
-      }
-      @keyframes pwPulse {
-        0%, 100% { box-shadow: 0 0 0 2px rgba(16, 185, 129, 0.2); }
-        50% { box-shadow: 0 0 0 5px rgba(16, 185, 129, 0.05); }
+      .bp-brand-name {
+        font-family: "Penry-Latin", "MiSans", sans-serif;
+        font-size: 15px;
+        font-weight: 700;
+        letter-spacing: 0.12em;
+        color: var(--bp-accent);
       }
       .pw-refresh {
-        width: 22px;
-        height: 22px;
+        width: 32px;
+        height: 32px;
         border-radius: 6px;
         border: none;
         background: transparent;
@@ -513,10 +507,14 @@
         flex-shrink: 0;
         transition: color 0.18s ease, background-color 0.18s ease, transform 0.3s ease;
       }
-      .pw-refresh:hover {
+      .pw-refresh:hover,
+      .pw-refresh:focus-visible {
         color: var(--bp-accent);
         background: var(--bp-accent-soft);
-        transform: rotate(90deg);
+      }
+      .pw-refresh:focus-visible {
+        outline: 2px solid var(--bp-accent);
+        outline-offset: 2px;
       }
       .pw-refresh svg {
         width: 13px;
@@ -524,35 +522,53 @@
       }
       .bp-route {
         display: grid;
-        grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+        grid-template-columns: minmax(0, 1fr) minmax(60px, 0.8fr) minmax(0, 1fr);
         align-items: center;
         gap: 8px;
-        margin-top: 12px;
+        margin-top: 22px;
       }
       .bp-station {
         display: flex;
         flex-direction: column;
-        gap: 2px;
+        gap: 6px;
         min-width: 0;
+      }
+      .bp-route.is-long-origin {
+        grid-template-columns: minmax(0, 1.6fr) 70px minmax(0, 1fr);
+      }
+      .bp-route.is-long-origin .bp-station:not(.is-dest) .bp-code {
+        font-size: 16px;
+        line-height: 1.4;
+        white-space: normal;
+        overflow-wrap: anywhere;
+      }
+      .bp-station:not(.is-dest) .bp-sub {
+        white-space: normal;
+        overflow-wrap: anywhere;
       }
       .bp-station.is-dest {
         text-align: right;
         align-items: flex-end;
       }
+      .bp-role {
+        font-size: 11px;
+        font-weight: 500;
+        letter-spacing: 0.12em;
+        color: var(--bp-muted);
+      }
       .bp-code {
-        font-family: "DingTalk-JinBuTi", "Penry-Latin", "MiSans", -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif;
-        font-size: 1.36rem;
-        line-height: 1.15;
+        max-width: 100%;
+        font-size: 24px;
+        font-weight: 700;
+        line-height: 1.25;
         color: var(--bp-ink);
         overflow: hidden;
         text-overflow: ellipsis;
         white-space: nowrap;
       }
-      .bp-station.is-dest .bp-code {
-        color: var(--bp-accent);
-      }
       .bp-sub {
-        font-size: 0.7rem;
+        max-width: 100%;
+        font-size: 12px;
         color: var(--bp-muted);
         overflow: hidden;
         text-overflow: ellipsis;
@@ -562,41 +578,43 @@
         display: flex;
         flex-direction: column;
         align-items: center;
-        gap: 3px;
+        gap: 5px;
       }
       .bp-arc-svg {
-        width: 72px;
-        height: 24px;
+        width: 100%;
+        max-width: 88px;
+        height: 38px;
         color: var(--bp-accent);
         overflow: visible;
       }
       .bp-dist {
-        font-size: 0.71rem;
+        font-size: 12px;
         font-weight: 600;
         font-variant-numeric: tabular-nums;
         color: var(--bp-accent);
         background: var(--bp-accent-soft);
-        padding: 1px 8px;
-        border-radius: 999px;
+        padding: 2px 9px;
+        border-radius: 6px;
+        line-height: 1.5;
         white-space: nowrap;
       }
       .bp-note {
-        font-size: 0.77rem;
-        line-height: 1.5;
+        font-size: 13px;
+        line-height: 1.7;
         color: var(--bp-sub);
-        margin-bottom: 10px;
+        margin-bottom: 16px;
         word-break: break-word;
       }
       .bp-foot {
         display: flex;
-        align-items: center;
+        align-items: flex-end;
         justify-content: space-between;
         gap: 10px;
       }
       .bp-meta {
         display: flex;
         flex-direction: column;
-        gap: 1px;
+        gap: 4px;
         min-width: 0;
       }
       .pw-ip-wrap {
@@ -636,7 +654,7 @@
         width: 58px;
         height: 22px;
         color: var(--bp-ink);
-        opacity: 0.42;
+        opacity: 0.5;
         flex-shrink: 0;
       }
       .pw-skeleton {
@@ -668,11 +686,17 @@
       .pw-retry-btn {
         padding: 4px 10px;
         border-radius: 8px;
-        border: 1px solid rgba(66, 90, 239, 0.28);
+        border: 1px solid var(--bp-dash);
         background: var(--bp-accent-soft);
         color: var(--bp-accent);
         font-size: 0.73rem;
         cursor: pointer;
+      }
+      @media (prefers-reduced-motion: reduce) {
+        #welcome-info *, #welcome-info *::before, #welcome-info *::after {
+          animation: none !important;
+          transition: none !important;
+        }
       }
     `;
     document.head.appendChild(style);
@@ -708,13 +732,15 @@
     const dist = hasCoords ? calculateDistance(info.lng, info.lat) : null;
     const distText = dist === null ? "-- km" : dist < 1 ? "< 1 km" : dist.toLocaleString() + " km";
     const shortOrigin = normPlace(info.city || info.prov || info.country) || "远方";
+    const isLongOrigin = Array.from(shortOrigin).length > 4;
     const provClean = info.prov || "";
     const originSub =
       info.country === "中国"
         ? provClean && normPlace(provClean) !== shortOrigin
           ? provClean
           : "中国"
-        : info.country || "访客坐标";
+        : [normPlace(provClean) !== shortOrigin ? provClean : "", info.country]
+            .filter(Boolean).join(" · ") || "访客坐标";
     const ipShort = info.ip ? (info.ip.includes(":") ? "IPv6" : info.ip) : "已隐匿";
     const tipText = getGreeting(info.country, info.prov, info.city);
     const shortTime = getShortTimeWord();
@@ -723,8 +749,8 @@
       <div class="bp-upper">
         <div class="bp-top">
           <span class="bp-brand">
-            <span class="pw-dot" aria-hidden="true"></span>
-            <span>PENRY AIR · 访客登机牌</span>
+            <span class="bp-brand-name">PENRY AIR</span>
+            <span>访客登机牌</span>
           </span>
           <button type="button" class="pw-refresh" id="pw-refresh" title="刷新定位" aria-label="刷新定位">
             <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
@@ -732,20 +758,27 @@
             </svg>
           </button>
         </div>
-        <div class="bp-route">
+        <div class="bp-route${isLongOrigin ? " is-long-origin" : ""}">
           <div class="bp-station">
-            <span class="bp-code">${esc(shortOrigin)}</span>
-            <span class="bp-sub">${esc(originSub)}</span>
+            <span class="bp-role">访客</span>
+            <span class="bp-code" title="${esc(shortOrigin)}">${esc(shortOrigin)}</span>
+            <span class="bp-sub" title="${esc(originSub)}">${esc(originSub)}</span>
           </div>
           <div class="bp-flight">
-            <svg class="bp-arc-svg" viewBox="0 0 76 26" fill="none" aria-hidden="true">
-              <path d="M5 22 Q 38 -2 71 22" stroke="currentColor" stroke-width="1.3" stroke-dasharray="3 3" stroke-opacity="0.55"/>
-              <path d="M44 9.5L35 6.8L37.4 10L35 13.2L44 9.5Z" fill="currentColor"/>
+            <svg class="bp-arc-svg" viewBox="0 0 88 42" fill="none" aria-hidden="true">
+              <path d="M5 33 Q44 -3 83 33" stroke="currentColor" stroke-opacity="0.16" stroke-width="1.2"/>
+              <path d="M5 33 Q44 -3 83 33" stroke="currentColor" stroke-opacity="0.65" stroke-width="1.2" stroke-dasharray="2 4" stroke-linecap="round"/>
+              <circle cx="5" cy="33" r="2.5" fill="var(--bp-card)" stroke="currentColor" stroke-width="1.2"/>
+              <circle cx="83" cy="33" r="2.5" fill="currentColor"/>
+              <circle cx="44" cy="15" r="13" fill="var(--bp-card)"/>
+              <circle cx="44" cy="15" r="12" fill="var(--bp-accent-soft)" stroke="currentColor" stroke-opacity="0.2"/>
+              <path d="M0 -9 C1 -9 1.5 -8 1.5 -6 L1.5 -2 L8 2 L8 4 L1.5 2 L1.5 6 L4 8 L4 9 L0 8 L-4 9 L-4 8 L-1.5 6 L-1.5 2 L-8 4 L-8 2 L-1.5 -2 L-1.5 -6 C-1.5 -8 -1 -9 0 -9Z" transform="translate(44 15) rotate(90)" fill="currentColor"/>
             </svg>
             <span class="bp-dist">${esc(distText)}</span>
           </div>
           <div class="bp-station is-dest">
-            <span class="bp-code">北京</span>
+            <span class="bp-role">博主</span>
+            <span class="bp-code">${esc(window.IP_CONFIG.BLOG_LOCATION.city)}</span>
             <span class="bp-sub">${esc(window.IP_CONFIG.BLOG_LOCATION.label)}</span>
           </div>
         </div>
