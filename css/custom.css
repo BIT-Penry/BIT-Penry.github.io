@@ -583,8 +583,7 @@ body,
 }
 
 /* --------------------------------------------------------------------------
-   8. 浅色模式白昼背景美学：双尺度工程方格 + 柔和日光弥散流动光斑
-   仅在浅色模式启用，完全不影响深色模式 #universe 星空特效
+   8. 昼夜双模背景美学：白昼双尺度工程方格 + 暗夜天体星图/轨道测绘稿
    -------------------------------------------------------------------------- */
 html:not([data-theme="dark"]) body:not([data-type="music"]) #web_bg {
   top: 0 !important;
@@ -650,11 +649,91 @@ html:not([data-theme="dark"]) #web_bg::after {
   animation: penryDaylightDriftB 32s ease-in-out infinite alternate;
 }
 
-/* 深色模式彻底关闭浅色光斑与动画，避免多余 GPU 消耗 */
-[data-theme="dark"] #web_bg::before,
-[data-theme="dark"] #web_bg::after {
-  display: none !important;
+/* --------------------------------------------------------------------------
+   8b. 深色模式暗夜背景美学：天体星图 / 轨道测绘稿（Astrometry & Orbital Chart）
+   三层纯 CSS + 内联 SVG 叠加（哑光微噪点深空底 + 中心消隐测绘方格与十字准星 + 双角偏心行星轨道弧）
+   彻底替代原 #universe 高频飞星 Canvas，0 JS / 0 帧率开销，严格锁在卡片底层
+   -------------------------------------------------------------------------- */
+html[data-theme="dark"] {
+  --global-bg: #12141c;
+  --anzhiyu-background: #12141c;
+}
+
+html[data-theme="dark"] body:not([data-type="music"]) #web_bg {
+  top: 0 !important;
+  left: 0 !important;
+  width: 100vw !important;
+  height: 100vh !important;
+  transform: none !important;
+  overflow: hidden;
+  background-color: #12141c !important;
+  background-image:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3CfeComponentTransfer%3E%3CfeFuncA type='linear' slope='0.028'/%3E%3C/feComponentTransfer%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E"),
+    radial-gradient(ellipse 76% 46% at 50% -4%, rgba(92, 161, 255, 0.11) 0%, rgba(66, 90, 239, 0.045) 46%, rgba(18, 20, 28, 0) 76%),
+    radial-gradient(circle at 88% 14%, rgba(242, 185, 75, 0.085) 0%, rgba(242, 185, 75, 0.025) 38%, rgba(18, 20, 28, 0) 68%),
+    radial-gradient(circle at 10% 88%, rgba(92, 161, 255, 0.075) 0%, rgba(56, 189, 248, 0.022) 40%, rgba(18, 20, 28, 0) 68%),
+    linear-gradient(180deg, #141722 0%, #12141c 52%, #0f1118 100%) !important;
+  background-size: 160px 160px, 100% 100%, 100% 100%, 100% 100%, 100% 100% !important;
+  background-position: 0 0, center, center, center, center !important;
+  background-repeat: repeat, no-repeat, no-repeat, no-repeat, no-repeat !important;
+}
+
+/* 第二层：中心阅读区渐隐的 28px/140px 双尺度测绘网格 + 140px 交点琥珀十字准星 */
+html[data-theme="dark"] body:not([data-type="music"]) #web_bg::before {
+  content: "";
+  display: block !important;
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+  pointer-events: none;
+  border-radius: 0;
+  background-color: transparent !important;
+  filter: none;
   animation: none !important;
+  will-change: auto;
+  background-image:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140' viewBox='0 0 140 140'%3E%3Cpath d='M1.5 7.5h4.2m3.6 0h4.2M7.5 1.5v4.2m0 3.6v4.2' stroke='%23f2b94b' stroke-opacity='0.24' stroke-width='1' stroke-linecap='round'/%3E%3Ccircle cx='7.5' cy='7.5' r='1' fill='%23f2b94b' fill-opacity='0.28'/%3E%3C/svg%3E"),
+    linear-gradient(to right, rgba(148, 163, 184, 0.072) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(148, 163, 184, 0.072) 1px, transparent 1px),
+    linear-gradient(to right, rgba(148, 163, 184, 0.034) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(148, 163, 184, 0.034) 1px, transparent 1px);
+  background-size: 140px 140px, 140px 140px, 140px 140px, 28px 28px, 28px 28px;
+  background-position: -7px -7px, 0 0, 0 0, 0 0, 0 0;
+  background-repeat: repeat;
+  -webkit-mask-image: radial-gradient(ellipse 48% 58% at 50% 54%, rgba(0, 0, 0, 0.14) 0%, rgba(0, 0, 0, 0.52) 54%, rgba(0, 0, 0, 0.96) 100%);
+  mask-image: radial-gradient(ellipse 48% 58% at 50% 54%, rgba(0, 0, 0, 0.14) 0%, rgba(0, 0, 0, 0.52) 54%, rgba(0, 0, 0, 0.96) 100%);
+}
+
+/* 第三层：右上与左下双角锚定偏心行星轨道弧与星历基准星点（呼应开屏 #loading-box 轨道设计） */
+html[data-theme="dark"] body:not([data-type="music"]) #web_bg::after {
+  content: "";
+  display: block !important;
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 2;
+  pointer-events: none;
+  border-radius: 0;
+  background-color: transparent !important;
+  filter: none;
+  animation: none !important;
+  will-change: auto;
+  background-image:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 680 680' fill='none'%3E%3Ccircle cx='560' cy='110' r='430' stroke='%2394a3b8' stroke-opacity='0.11' stroke-width='1' stroke-dasharray='3 8'/%3E%3Ccircle cx='560' cy='110' r='300' stroke='%23f2b94b' stroke-opacity='0.125' stroke-width='1'/%3E%3Ccircle cx='560' cy='110' r='300' stroke='%23f2b94b' stroke-opacity='0.27' stroke-width='1.35' stroke-linecap='round' stroke-dasharray='195 1800' transform='rotate(116 560 110)'/%3E%3Ccircle cx='311.3' cy='277.8' r='2.1' fill='%237dd3fc' fill-opacity='0.48'/%3E%3Cg transform='translate(560 110) rotate(-26)'%3E%3Cellipse cx='0' cy='0' rx='390' ry='138' stroke='%23f2b94b' stroke-opacity='0.155' stroke-width='1'/%3E%3Cline x1='-430' y1='0' x2='110' y2='0' stroke='%2394a3b8' stroke-opacity='0.09' stroke-width='1' stroke-dasharray='2 7'/%3E%3Ccircle cx='-361.6' cy='51.7' r='2.8' fill='%23f2b94b' fill-opacity='0.55'/%3E%3Ccircle cx='-361.6' cy='51.7' r='8.5' stroke='%23f2b94b' stroke-opacity='0.24' stroke-width='1'/%3E%3C/g%3E%3Cpath d='M380 392h12M386 386v12' stroke='%2393c5fd' stroke-opacity='0.2' stroke-width='1'/%3E%3Ccircle cx='386' cy='392' r='1.5' fill='%2393c5fd' fill-opacity='0.35'/%3E%3Ccircle cx='210' cy='84' r='1.2' fill='%23e2e8f0' fill-opacity='0.26'/%3E%3Ccircle cx='284' cy='152' r='1.1' fill='%23f2b94b' fill-opacity='0.28'/%3E%3Ccircle cx='154' cy='218' r='1' fill='%23e2e8f0' fill-opacity='0.2'/%3E%3Ccircle cx='518' cy='468' r='1.2' fill='%23f2b94b' fill-opacity='0.3'/%3E%3Ccircle cx='612' cy='356' r='1.1' fill='%23e2e8f0' fill-opacity='0.24'/%3E%3Ccircle cx='462' cy='558' r='1' fill='%23e2e8f0' fill-opacity='0.2'/%3E%3C/svg%3E"),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 640' fill='none'%3E%3Cg transform='translate(110 530)'%3E%3Ccircle cx='0' cy='0' r='410' stroke='%2394a3b8' stroke-opacity='0.105' stroke-width='1' stroke-dasharray='4 9'/%3E%3Ccircle cx='0' cy='0' r='285' stroke='%235ca1ff' stroke-opacity='0.125' stroke-width='1'/%3E%3Ccircle cx='0' cy='0' r='285' stroke='%235ca1ff' stroke-opacity='0.26' stroke-width='1.3' stroke-linecap='round' stroke-dasharray='175 1800' transform='rotate(-66)'/%3E%3Cg transform='rotate(-22)'%3E%3Cellipse cx='0' cy='0' rx='365' ry='126' stroke='%235ca1ff' stroke-opacity='0.135' stroke-width='1'/%3E%3Cline x1='-100' y1='0' x2='405' y2='0' stroke='%2394a3b8' stroke-opacity='0.085' stroke-width='1' stroke-dasharray='2 7'/%3E%3Ccircle cx='328.1' cy='-55.2' r='2.5' fill='%235ca1ff' fill-opacity='0.5'/%3E%3Ccircle cx='328.1' cy='-55.2' r='8' stroke='%235ca1ff' stroke-opacity='0.22' stroke-width='1'/%3E%3C/g%3E%3C/g%3E%3Cpath d='M86 168h12M92 162v12' stroke='%23f2b94b' stroke-opacity='0.2' stroke-width='1'/%3E%3Ccircle cx='92' cy='168' r='1.4' fill='%23f2b94b' fill-opacity='0.34'/%3E%3Ccircle cx='238' cy='124' r='1.1' fill='%23e2e8f0' fill-opacity='0.24'/%3E%3Ccircle cx='58' cy='286' r='1' fill='%2393c5fd' fill-opacity='0.24'/%3E%3Ccircle cx='346' cy='232' r='1.1' fill='%23e2e8f0' fill-opacity='0.2'/%3E%3Ccircle cx='436' cy='488' r='1.2' fill='%2393c5fd' fill-opacity='0.26'/%3E%3Ccircle cx='492' cy='396' r='1' fill='%23e2e8f0' fill-opacity='0.2'/%3E%3C/svg%3E");
+  background-size: clamp(340px, 45vw, 680px) clamp(340px, 45vw, 680px), clamp(320px, 42vw, 640px) clamp(320px, 42vw, 640px);
+  background-position: top right, bottom left;
+  background-repeat: no-repeat, no-repeat;
+  -webkit-mask-image: radial-gradient(ellipse 40% 52% at 50% 54%, rgba(0, 0, 0, 0.14) 0%, rgba(0, 0, 0, 0.74) 56%, #000 100%);
+  mask-image: radial-gradient(ellipse 40% 52% at 50% 54%, rgba(0, 0, 0, 0.14) 0%, rgba(0, 0, 0, 0.74) 56%, #000 100%);
+}
+
+html[data-theme="dark"] body[data-type="music"] #web_bg::before,
+html[data-theme="dark"] body[data-type="music"] #web_bg::after {
+  display: none !important;
 }
 
 /* 浅色模式下卡片轻微通透，与背后白昼光晕自然融合，同时保持正文高对比度 */
