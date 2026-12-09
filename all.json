@@ -3,11 +3,31 @@
     "friends_num": 9,
     "active_num": 8,
     "article_num": 89,
-    "last_updated_time": "2026-12-09T01:56:58.739Z",
-    "last_attempt_time": "2026-12-09T01:56:58.739Z",
-    "failed_num": 2
+    "last_updated_time": "2026-12-09T18:02:35.866Z",
+    "last_attempt_time": "2026-12-09T18:02:35.866Z",
+    "failed_num": 1
   },
   "article_data": [
+    {
+      "title": "在Mac上使用Drawthings和SeedVR2模型实现免费的图片放大",
+      "link": "https://blog.zhheo.com/p/z9ar8vxs.html",
+      "author": "张洪Heo",
+      "avatar": "https://p.zhheo.com/8DSTSS20990281646044689944.PNG!cover_mini",
+      "summary": "这篇文章介绍了在 Mac 上用 DrawThings 搭配 SeedVR2 模型免费放大图片的方法。作者对比了 ComfyUI 和 mlx-gen，指出它们在 Mac 上性能吃紧，而 DrawThings 支持 SeedVR2，还能用免费社区算力把图片转高清，无需本地下载模型。文中给出了横版 16:9 的放大配置方案（3840×2112、seedvr2_7b…",
+      "created": "2026-12-09T10:46:45.000Z",
+      "updated": "2026-12-09T10:46:45.000Z",
+      "site": "https://blog.zhheo.com/"
+    },
+    {
+      "title": "腾讯云又免费送无限流量CDN了，腾讯云EO和宝塔的活动可以领一波",
+      "link": "https://blog.zhheo.com/p/5zfhvi9p.html",
+      "author": "张洪Heo",
+      "avatar": "https://p.zhheo.com/8DSTSS20990281646044689944.PNG!cover_mini",
+      "summary": "这篇文章介绍了腾讯云 EO 免费无限流量 CDN 套餐领取活动。作者站点基本都用腾讯云 EO 加速，按 100G 流量 20 元计算，每月能省下 250 多元，静态站速度几乎不受影响；免费 CDN 即使被攻击也不心疼，还自带攻击防护。此前开通需兑换码，作者曾发过几批，现在通过活动链接可直接免费领取套餐。活动主要为了宣传宝塔已支持 EO 加速插件，一个一级域名…",
+      "created": "2026-12-09T04:17:36.000Z",
+      "updated": "2026-12-09T04:17:36.000Z",
+      "site": "https://blog.zhheo.com/"
+    },
     {
       "title": "手机与 Windows Mac 电脑互传文件免装App：nekodrop 和 anDrop 上手",
       "link": "https://blog.zhheo.com/p/4nof3lib.html",
@@ -186,26 +206,6 @@
       "summary": "这篇文章介绍了 EncoDeck，一个用 WinUI 3 写的 Windows 耳机控制工具，把欢律里常用的耳机设置搬到电脑上：电量、降噪切换、EQ、空间音频、触控手势和双设备连接都能在托盘面板里完成，还能绑全局快捷键。文章说明了它的托盘快捷面板、连接弹窗不抢音频等细节，也提醒真机验证目前集中在 OPPO Enco X4，其他品牌多为协议移植实现，写入功能尚…",
       "created": "2026-10-26T05:10:37.000Z",
       "updated": "2026-10-26T05:10:37.000Z",
-      "site": "https://blog.zhheo.com/"
-    },
-    {
-      "title": "给 AI 编程限个上下文：把窗口砍到 300k 反而更省",
-      "link": "https://blog.zhheo.com/p/rdxftsp4.html",
-      "author": "张洪Heo",
-      "avatar": "https://p.zhheo.com/8DSTSS20990281646044689944.PNG!cover_mini",
-      "summary": "这篇文章介绍了把 AI 编程的活动上下文从 1M 压到 30 万 token 后，花费明显下降、体验却没变差的经历。文章从 lost in the middle 现象说起，解释上下文窗口并非越大越好；再结合 OpenAI Codex 产品负责人 Alexander Embiricos 的采访，拆解 compaction 机制如何横跨模型、API 和 harn…",
-      "created": "2026-10-23T08:36:13.000Z",
-      "updated": "2026-10-23T08:36:13.000Z",
-      "site": "https://blog.zhheo.com/"
-    },
-    {
-      "title": "华为云200块钱能用多少 DeepSeek-V4.1-Flash ？",
-      "link": "https://blog.zhheo.com/p/ij44odfx.html",
-      "author": "张洪Heo",
-      "avatar": "https://p.zhheo.com/8DSTSS20990281646044689944.PNG!cover_mini",
-      "summary": "这篇文章介绍了作者用华为云200 元无门槛券实测 DeepSeek-V4.1-Flash 的花费情况。华为云限制每分钟最多 100 万 token，速度快的模型极易触顶，即使单线程任务也会被限速中断，最终出现 22% 的失败率，想解除限额还得提交工单。本次测试约 2.5 亿 token 就花掉 193.97 元，缓存命中率低到离谱，推高了单价。作者建议：没有…",
-      "created": "2026-10-22T06:43:50.000Z",
-      "updated": "2026-10-22T06:43:50.000Z",
       "site": "https://blog.zhheo.com/"
     },
     {
