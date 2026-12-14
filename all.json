@@ -3,11 +3,21 @@
     "friends_num": 9,
     "active_num": 8,
     "article_num": 89,
-    "last_updated_time": "2026-12-14T03:52:18.225Z",
-    "last_attempt_time": "2026-12-14T03:52:18.225Z",
+    "last_updated_time": "2026-12-14T21:11:38.145Z",
+    "last_attempt_time": "2026-12-14T21:11:38.145Z",
     "failed_num": 2
   },
   "article_data": [
+    {
+      "title": "眩晕瘫坐，GPT6.3 Astra 大人建模能力太猛了，一句话许愿式编程吓哭了",
+      "link": "https://blog.zhheo.com/p/jwcgv1yh.html",
+      "author": "张洪Heo",
+      "avatar": "https://p.zhheo.com/8DSTSS20990281646044689944.PNG!cover_mini",
+      "summary": "这篇文章介绍了作者用GPT-6.3 Astra重做「洪绘烧纸」网页建模的过程，仅凭一句提示词，五个场景便焕然一新，雪山的质感、天空的层次和火光效果让人眩晕瘫坐。对比此前 DeepSeek 4.1 flash 做出的粗糙模型，差距一目了然，也让人直观感受到一句话许愿式编程的威力。文章还记录了3520 万 token、约一小时的实际消耗，接近 Plus 会员一轮…",
+      "created": "2026-12-14T11:12:36.000Z",
+      "updated": "2026-12-14T11:12:36.000Z",
+      "site": "https://blog.zhheo.com/"
+    },
     {
       "title": "从 ZeroTier 换到 Tailscale：延迟从 880ms 降到 19ms",
       "link": "https://blog.zhheo.com/p/u8je6eib.html",
@@ -196,16 +206,6 @@
       "summary": "这篇文章介绍了 JPEG XL 的来路、特性和目前的浏览器支持情况，并把它和 AVIF、WebP、 HEIF 放在一起比较。文章说明了 JXL 作为 ISO/IEC 18181 国际标准的定位，以及 无损 JPEG 转码、渐进解码等实用特性；也梳理了 Chrome 曾移除 JXL、又在 Chrome 155 重新支持这段反复。最后按网页、照片归档、手机拍摄、…",
       "created": "2026-10-29T07:25:04.000Z",
       "updated": "2026-10-29T07:25:04.000Z",
-      "site": "https://blog.zhheo.com/"
-    },
-    {
-      "title": "iOS27.2支持禁止应用使用摇一摇广告了，不影响导航软件和视频软件",
-      "link": "https://blog.zhheo.com/p/wwo2eeec.html",
-      "author": "张洪Heo",
-      "avatar": "https://p.zhheo.com/8DSTSS20990281646044689944.PNG!cover_mini",
-      "summary": "这篇文章介绍了 iOS 27.2 新增的限制运动数据功能，用来屏蔽应用通过摇一摇触发的开屏广告。开启路径是进入隐私与安全，选择运动与健身，再点限制运动数据，最后在右上角编辑中把所有应用加入列表。文章同时澄清了两个常见误解：限制动作数据不影响视频软件的横竖屏自动切换，也不影响导航软件的陀螺仪。作者建议先把所有软件都加入列表，遇到不可用的情况再单独解禁，并预测摇…",
-      "created": "2026-10-27T02:50:43.000Z",
-      "updated": "2026-10-27T02:50:43.000Z",
       "site": "https://blog.zhheo.com/"
     },
     {
