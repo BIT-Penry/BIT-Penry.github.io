@@ -3,11 +3,31 @@
     "friends_num": 9,
     "active_num": 8,
     "article_num": 89,
-    "last_updated_time": "2026-12-15T19:40:16.665Z",
-    "last_attempt_time": "2026-12-15T19:40:16.665Z",
-    "failed_num": 2
+    "last_updated_time": "2026-12-16T09:14:49.142Z",
+    "last_attempt_time": "2026-12-16T09:14:49.142Z",
+    "failed_num": 3
   },
   "article_data": [
+    {
+      "title": "如何判断某一个AI模型的性能怎么样？modeldial上手",
+      "link": "https://blog.zhheo.com/p/toj7as1c.html",
+      "author": "张洪Heo",
+      "avatar": "https://p.zhheo.com/8DSTSS20990281646044689944.PNG!cover_mini",
+      "summary": "这篇文章介绍了模型性能评测该怎么判断：面对满屏排行和各种分数，不必逐个了解排行榜，可以直接用中文友好的 modeldial 对比不同模型的强弱、差距和擅长方向。文章以作者实际需求为例，用 DeepSeek 与免费的 Muse Ember 1.1 对比，直观看到两者水平，避免再靠联网搜索拼凑含糊结论。最后作者发现 Muse Ember 1.1 略强于 Deep…",
+      "created": "2026-12-16T06:51:22.000Z",
+      "updated": "2026-12-16T06:51:22.000Z",
+      "site": "https://blog.zhheo.com/"
+    },
+    {
+      "title": "GenOffice上手：开源免费AI Office，让AI更好的帮你编辑 Word Excel PPT PDF",
+      "link": "https://blog.zhheo.com/p/mbroswpd.html",
+      "author": "张洪Heo",
+      "avatar": "https://p.zhheo.com/8DSTSS20990281646044689944.PNG!cover_mini",
+      "summary": "这篇文章介绍了作者用 GenOffice 替换 WorkBuddy 的过程。GenOffice 是 Genspark AI 开源的免费 AI Office 套件，支持 docx、xlsx、pptx、PDF、Markdown 和 HTML，能通过 MCP 和 CLI 接入 Claude Code、OpenClaw 等客户端。实测了文档编辑、中文转 PDF 和分…",
+      "created": "2026-12-16T03:17:46.000Z",
+      "updated": "2026-12-16T03:17:46.000Z",
+      "site": "https://blog.zhheo.com/"
+    },
     {
       "title": "眩晕瘫坐，GPT6.3 Astra 大人建模能力太猛了，一句话许愿式编程吓哭了",
       "link": "https://blog.zhheo.com/p/jwcgv1yh.html",
@@ -179,16 +199,6 @@
       "site": "https://blog.zhheo.com/"
     },
     {
-      "title": "iOS27的设计规范：iPhone18系列、iPhoneDuo 设计尺寸、设备分辨率",
-      "link": "https://blog.zhheo.com/p/8n4lwvf4.html",
-      "author": "张洪Heo",
-      "avatar": "https://p.zhheo.com/8DSTSS20990281646044689944.PNG!cover_mini",
-      "summary": "这篇文章介绍了 iOS 27 的设计尺寸变化，补齐 iPhone 18 Pro 系列 和首款折叠屏 iPhone Duo 的画布、屏幕像素与适配要点。文中给出 iPhone 18 Pro、18 Pro Max 以及 Duo 内外屏的 pt 尺寸，也保留了过去所有 iPhone、iPad 的参数表。作者还结合 iOS 27 UI Kit 的更新，聊了 Liqu…",
-      "created": "2026-11-03T04:29:23.000Z",
-      "updated": "2026-11-03T04:29:23.000Z",
-      "site": "https://blog.zhheo.com/"
-    },
-    {
       "title": "Roofline模型",
       "link": "https://hatrix.site/posts/Roofline%E6%A8%A1%E5%9E%8B/",
       "author": "Hatrix",
@@ -197,16 +207,6 @@
       "created": "2026-11-03T00:00:00.000Z",
       "updated": "2026-11-03T00:00:00.000Z",
       "site": "https://hatrix.site/"
-    },
-    {
-      "title": "图片格式怎么选：JPEG XL、AVIF、WebP、HEIF 的科普与取舍",
-      "link": "https://blog.zhheo.com/p/gev3cm0t.html",
-      "author": "张洪Heo",
-      "avatar": "https://p.zhheo.com/8DSTSS20990281646044689944.PNG!cover_mini",
-      "summary": "这篇文章介绍了 JPEG XL 的来路、特性和目前的浏览器支持情况，并把它和 AVIF、WebP、 HEIF 放在一起比较。文章说明了 JXL 作为 ISO/IEC 18181 国际标准的定位，以及 无损 JPEG 转码、渐进解码等实用特性；也梳理了 Chrome 曾移除 JXL、又在 Chrome 155 重新支持这段反复。最后按网页、照片归档、手机拍摄、…",
-      "created": "2026-10-29T07:25:04.000Z",
-      "updated": "2026-10-29T07:25:04.000Z",
-      "site": "https://blog.zhheo.com/"
     },
     {
       "title": "WSL2和Docker环境",
