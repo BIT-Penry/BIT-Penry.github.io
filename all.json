@@ -3,11 +3,31 @@
     "friends_num": 9,
     "active_num": 8,
     "article_num": 89,
-    "last_updated_time": "2026-12-20T23:42:14.169Z",
-    "last_attempt_time": "2026-12-20T23:42:14.169Z",
-    "failed_num": 1
+    "last_updated_time": "2026-12-21T05:54:38.014Z",
+    "last_attempt_time": "2026-12-21T05:54:38.014Z",
+    "failed_num": 2
   },
   "article_data": [
+    {
+      "title": "将SIM卡插到Mac收短信：Air780EPM 上手，全网通的短信接收器",
+      "link": "https://blog.zhheo.com/p/tz43sj06.html",
+      "author": "张洪Heo",
+      "avatar": "https://p.zhheo.com/8DSTSS20990281646044689944.PNG!cover_mini",
+      "summary": "这篇文章介绍了作者用电信卡收短信，从挑 4G 模组到刷机的过程。Air780EPM USB 网卡跑的是 Air780ER2 的 109 号固件，没有短信库；作者向日志口发 DIAG 帧进下载模式，刷入 LuatOS-SoC_V2058_Air780EPM_106 内核，写了 LuatOS 短信脚本，通过 USB 虚拟串口用 JSON 协议收发短信。文中还给了…",
+      "created": "2026-12-21T05:17:08.000Z",
+      "updated": "2026-12-21T05:17:08.000Z",
+      "site": "https://blog.zhheo.com/"
+    },
+    {
+      "title": "Mac无法解锁磁盘：检测到磁盘出现问题，怎么解决？",
+      "link": "https://blog.zhheo.com/p/jqa1qood.html",
+      "author": "张洪Heo",
+      "avatar": "https://p.zhheo.com/8DSTSS20990281646044689944.PNG!cover_mini",
+      "summary": "这篇文章介绍了作者把移动硬盘接在全 USB-C 扩展坞上出现异响，随后直连 Mac 却提示无法解锁磁盘的经历。文中记录了系统报错、问 AI 和 Codex（gpt-6.3-astra）排查未果的过程，以及在 Reddit 帖子中找到线索后，用 Disk Drill 扫描出 1,517,778 个文件、1.82 TB 数据并恢复的经历。作者最后建议移动硬盘非必…",
+      "created": "2026-12-21T03:05:29.000Z",
+      "updated": "2026-12-21T03:05:29.000Z",
+      "site": "https://blog.zhheo.com/"
+    },
     {
       "title": "洪绘NAT检测发布！NAT类型如何判断，如何提升家里的NAT级别 支持安卓、win和Mac",
       "link": "https://blog.zhheo.com/p/f6f2h747.html",
@@ -119,16 +139,6 @@
       "site": "https://blog.zhheo.com/"
     },
     {
-      "title": "苹果M芯片我该怎么选？M1和M6到底在做某件事的时候差多少？",
-      "link": "https://blog.zhheo.com/p/st6h457x.html",
-      "author": "张洪Heo",
-      "avatar": "https://p.zhheo.com/8DSTSS20990281646044689944.PNG!cover_mini",
-      "summary": "这篇文章介绍了HeoRank的来由。作者常被问「做视频剪辑该选 M6 还是 M4 Pro」「两者差多少性能」，每次只能凭印象给个模糊倍数，过几天数字还会变，缺少稳定、可量化的参照。网上现成的对比工具要么不好用，要么口径不清，于是他按不同使用场景给芯片打场景分，例如视频剪辑里 M5 Pro 是 388 分、M6 是 273 分。把分数和价格放在一起看，选机就不…",
-      "created": "2026-11-13T03:55:38.000Z",
-      "updated": "2026-11-13T03:55:38.000Z",
-      "site": "https://blog.zhheo.com/"
-    },
-    {
       "title": "微架构设计方法学",
       "link": "https://hatrix.site/posts/%E5%BE%AE%E6%9E%B6%E6%9E%84%E8%AE%BE%E8%AE%A1%E6%96%B9%E6%B3%95%E5%AD%A6/",
       "author": "Hatrix",
@@ -147,16 +157,6 @@
       "created": "2026-11-11T00:00:00.000Z",
       "updated": "2026-11-11T00:00:00.000Z",
       "site": "https://hatrix.site/"
-    },
-    {
-      "title": "博客七周年记",
-      "link": "https://blog.zhheo.com/p/74qioc4q.html",
-      "author": "张洪Heo",
-      "avatar": "https://p.zhheo.com/8DSTSS20990281646044689944.PNG!cover_mini",
-      "summary": "这篇文章介绍了作者运营博客七周年的回顾与感悟。今年是AI影响最大的一年，作者近八成电脑操作都通过AI完成，并用OpenClaw打通了从家到公司的全链路，操控软路由、NAS与智能家居。文中分享了主力模型deepseek的使用成本、AI辅助博客创作的方式，以及借助suno还原旧作等音乐创作经历，还谈到自研桌面软件、数码消费降温，以及博客未来作为深度问题靠谱信源的…",
-      "created": "2026-11-09T04:16:47.000Z",
-      "updated": "2026-11-09T04:16:47.000Z",
-      "site": "https://blog.zhheo.com/"
     },
     {
       "title": "以少年之名，赴人间之约",
